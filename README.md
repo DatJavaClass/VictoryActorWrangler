@@ -63,5 +63,3 @@ Library names only narrows the whole report to your resource names. Run that one
 ## One more thing
 
 Iron Kingdoms holds a special place in my heart and somehow sneaks into all my d20 based games, as much as a warjack can sneak. If yours needs stat blocks for the jacks, [JackForge](https://github.com/DatJavaClass/JackForge) converts WarMachine warjacks into Pathfinder 1e and 2e.
-
-Built and Vibed with AI.

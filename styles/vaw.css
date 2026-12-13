@@ -1,3 +1,11 @@
+/*
+File Name: vaw.css
+Creator: Victor S. (DatJavaClass)
+Associated Files: vaw.js, app.js
+Exposed Vars: none
+Exposed Funcs: none
+Desc: The Actors tab button, the dark wrangler window with its tabs, cards and forms, and the audit table in both the dialog and chat.
+*/
 /* Actors tab button, matches the header buttons. */
 #actors .vaw-open { flex: 0 0 auto; height: 28px; margin: 0; padding: 0 8px; line-height: 1; white-space: nowrap; background: rgba(60, 60, 60, 0.6); border: 1px solid #191813; border-radius: 3px; color: #f0f0e0; font-family: 'Signika', sans-serif; font-size: 12.5px; cursor: pointer; }
 #actors .vaw-open:hover { background: rgba(90, 90, 90, 0.6); box-shadow: 0 0 5px #ff6400; }
